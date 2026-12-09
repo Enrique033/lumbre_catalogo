@@ -45,7 +45,7 @@ describe('buildWhatsAppUrl', () => {
    buildCartMessage
    --------------------------------------------------------- */
 describe('buildCartMessage', () => {
-  const PIECE = { title: 'Colgante Alba', price: 480, currency: 'EUR' }
+  const PIECE = { title: 'Colgante Alba', price: 480, currency: 'PEN' }
 
   it('lista las líneas con cantidad y total de línea', () => {
     const msg = buildCartMessage([{ piece: PIECE, qty: 2 }], 960)
@@ -55,11 +55,13 @@ describe('buildCartMessage', () => {
 
   it('incluye el total del pedido', () => {
     const msg = buildCartMessage([{ piece: PIECE, qty: 1 }], 480)
-    expect(msg).toContain('Total: 480')
+    expect(msg).toContain('Total:')
+    expect(msg).toContain('480')
   })
 
   it('responde ante líneas vacías', () => {
-    expect(buildCartMessage([], 0)).toContain('Total: 0')
+    expect(buildCartMessage([], 0)).toContain('Total:')
+    expect(buildCartMessage([], 0)).toContain('0')
   })
 })
 

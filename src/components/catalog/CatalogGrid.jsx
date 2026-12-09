@@ -28,9 +28,9 @@ export function CatalogGrid({ items, query, category, onOpen, onCategoryChange, 
   return (
     <div
       className={[
-        'grid grid-cols-1 gap-3.5 pt-2 pb-1',
-        'sm:grid-cols-2 sm:gap-5',
-        'lg:grid-cols-3 lg:gap-6',
+        'catalog-editorial-grid grid grid-cols-1 gap-x-5 gap-y-8 pt-2 pb-1',
+        'sm:grid-cols-2 sm:gap-x-6',
+        'lg:grid-cols-12 lg:gap-x-7 lg:gap-y-10',
         'transition-opacity duration-150 ease-quart',
         animating ? 'opacity-45' : 'opacity-100',
       ].join(' ')}

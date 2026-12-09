@@ -10,7 +10,7 @@ export const CATALOG = [
     details:
       'Alba nació de la idea de reducir una lámpara a dos materiales: lino y latón. La pantalla se tensa a mano sobre una estructura ligera que proyecta una luz cálida y difusa, sin brillos directos. Pensada para colgarse sobre mesas de comedor y recibidores.',
     price: 480,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'En stock',
     availabilityState: 'stock',
     featured: true,
@@ -41,7 +41,7 @@ export const CATALOG = [
     details:
       'Un aro fino que parece flotar sobre la mesa. El difusor opal distribuye la luz sin sombras y el aluminio anodizado mantiene un acabado sobrio y duradero. Ideal para islas de cocina y espacios de trabajo donde la luz debe ser limpia.',
     price: 620,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'En stock',
     availabilityState: 'stock',
     featured: false,
@@ -71,7 +71,7 @@ export const CATALOG = [
     details:
       'Cada Racimo se sopla en nuestro taller y se monta pieza a pieza. Las esferas, ligeramente irregulares, filtran la luz con matices distintos según el grosor del vidrio. Edición limitada a 40 unidades por serie, numeradas.',
     price: 1240,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'Bajo pedido 4-6 semanas',
     availabilityState: 'pedido',
     featured: true,
@@ -102,7 +102,7 @@ export const CATALOG = [
     details:
       'Orza recupera la forma de los antiguos recipientes de aceite y la traduce en una lámpara de sobremesa. Cada base se tornea y se cuece en nuestro horno, por lo que ninguna pieza es idéntica a otra. La pantalla de lino crudo filtra una luz tibia, pensada para dormitorios y mesillas.',
     price: 260,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'En stock',
     availabilityState: 'stock',
     featured: false,
@@ -132,7 +132,7 @@ export const CATALOG = [
     details:
       'Bruma concentra la luz en un punto sin deslumbrar. La cúpula de vidrio opal difumina la fuente y el regulador táctil permite pasar de una luz tenue a una luz de trabajo con un solo gesto. Perfecta para escritorios pequeños.',
     price: 195,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'En stock',
     availabilityState: 'stock',
     featured: false,
@@ -158,7 +158,7 @@ export const CATALOG = [
     details:
       'Cordel es nuestra lámpara más textil. La pantalla se trenza a mano con cordel de yute natural y reposa sobre una base de roble macizo sin tratar. Cada pieza gana carácter con el uso: el yute se oscurece ligeramente y la madera se pule con el roce.',
     price: 340,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'Bajo pedido 4-6 semanas',
     availabilityState: 'pedido',
     featured: false,
@@ -188,7 +188,7 @@ export const CATALOG = [
     details:
       'Vigía nace de las lámparas de trabajo industriales, pero depuradas. El brazo articulado en acero permite orientar la luz a voluntad, y el contrapeso oculto en la base mantiene la pieza estable sin renunciar a una silueta ligera. Pensada para leer y para trabajar.',
     price: 890,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'En stock',
     availabilityState: 'stock',
     featured: true,
@@ -219,7 +219,7 @@ export const CATALOG = [
     details:
       'Tótem es casi una pieza de mobiliario. La columna de roble macizo se ensambla sin tornillos visibles y el difusor textil proyecta la luz hacia el techo, generando una iluminación ambiental muy suave. Edición limitada a 25 unidades por serie.',
     price: 1450,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'Edición limitada',
     availabilityState: 'limitada',
     featured: false,
@@ -249,7 +249,7 @@ export const CATALOG = [
     details:
       'Nido se instala en pasillos y escaleras, donde la luz necesita acompañar sin invadir. Su forma de medio aro proyecta un haz hacia arriba y otro hacia abajo, dibujando dos franjas suaves en la pared. Latón sin lacar: envejece con dignidad.',
     price: 210,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'En stock',
     availabilityState: 'stock',
     featured: false,
@@ -275,7 +275,7 @@ export const CATALOG = [
     details:
       'Línea es la pieza más discreta del catálogo. Una barra fina de aluminio con difusor continuo que ilumina de manera uniforme, ideal sobre espejos de baño o encimeras. Se instala en horizontal o vertical.',
     price: 165,
-    currency: 'EUR',
+    currency: 'PEN',
     availability: 'En stock',
     availabilityState: 'stock',
     featured: false,

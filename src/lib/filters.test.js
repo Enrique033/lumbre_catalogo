@@ -16,7 +16,7 @@ const FIXTURES = [
     description: 'Pantalla de lino tensado sobre latón cepillado.',
     details: 'Pieza pensada para comedor.',
     price: 480,
-    currency: 'EUR',
+    currency: 'PEN',
     featured: true,
     date: '2025-11-04',
     tags: ['latón', 'lino', 'comedor'],
@@ -29,7 +29,7 @@ const FIXTURES = [
     description: 'Base de cerámica torneada a mano.',
     details: 'Pensada para dormitorio.',
     price: 260,
-    currency: 'EUR',
+    currency: 'PEN',
     featured: false,
     date: '2025-06-10',
     tags: ['cerámica', 'dormitorio'],
@@ -42,7 +42,7 @@ const FIXTURES = [
     description: 'Aro de aluminio anodizado con difusor opal.',
     details: 'Ideal para cocina.',
     price: 620,
-    currency: 'EUR',
+    currency: 'PEN',
     featured: false,
     date: '2025-08-19',
     tags: ['aluminio', 'cocina'],
@@ -228,17 +228,15 @@ describe('applyFilters', () => {
    format
    --------------------------------------------------------- */
 describe('formatPrice', () => {
-  it('formatea precios enteros en EUR', () => {
-    // El espacio entre número y € varía por versión de ICU, pero
-    // siempre contiene el número y el símbolo.
-    const result = formatPrice(480, 'EUR')
+  it('formatea precios enteros en soles', () => {
+    const result = formatPrice(480, 'PEN')
     expect(result).toContain('480')
-    expect(result).toContain('€')
+    expect(result).toMatch(/S\//)
   })
 
   it('usa separador de miles', () => {
-    const result = formatPrice(1450, 'EUR')
-    expect(result).toMatch(/1[.\s]?450/)
+    const result = formatPrice(1450, 'PEN')
+    expect(result).toMatch(/1[,\s]?450/)
   })
 
   it('devuelve cadena vacía ante valor inválido', () => {

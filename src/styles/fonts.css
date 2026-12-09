@@ -7,7 +7,6 @@
 
 body {
   font-family: var(--font-sans);
-  font-feature-settings: 'cv11'; /* Inter: 'a' de un solo piso */
   font-optical-sizing: auto;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;

@@ -15,6 +15,9 @@ import { ContactDialog } from '@/components/contact/ContactDialog.jsx'
 import { CartDialog } from '@/components/cart/CartDialog.jsx'
 import { WhatsAppFab } from '@/components/layout/WhatsAppFab.jsx'
 import { LightSwitch } from '@/components/layout/LightSwitch.jsx'
+import { BrandIntroduction } from '@/components/catalog/BrandIntroduction.jsx'
+import { WorkshopSection } from '@/components/catalog/WorkshopSection.jsx'
+import { ProjectsSection } from '@/components/catalog/ProjectsSection.jsx'
 
 import { ContactSection } from '@/components/contact/ContactSection.jsx'
 import { useCatalog } from '@/hooks/useCatalog.js'
@@ -86,6 +89,8 @@ function CatalogExperience() {
       <main id="main">
         <Hero />
 
+        <BrandIntroduction />
+
         <section id="catalogo" aria-labelledby="catalogo-title">
           <h2 id="catalogo-title" className="sr-only">
             Catálogo de piezas
@@ -131,6 +136,9 @@ function CatalogExperience() {
             />
           </Container>
         </section>
+
+        <WorkshopSection />
+        <ProjectsSection />
 
         <ContactSection />
       </main>

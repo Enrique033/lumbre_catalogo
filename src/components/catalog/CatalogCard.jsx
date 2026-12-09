@@ -20,7 +20,7 @@ export function CatalogCard({ item, onOpen, index = 0 }) {
   }
 
   return (
-    <article className="group relative reveal" style={{ '--i': Math.min(index, 11) }}>
+    <article className={`catalog-card catalog-card-${index % 5} group relative reveal`} style={{ '--i': Math.min(index, 11) }}>
       <a
         href={`#/pieza/${item.slug}`}
         data-slug={item.slug}
@@ -28,14 +28,14 @@ export function CatalogCard({ item, onOpen, index = 0 }) {
         onClick={handleClick}
         className={[
           'flex flex-col h-full overflow-hidden no-underline text-inherit',
-          'bg-surface border border-border rounded-card shadow-base',
-          'transition-[transform,box-shadow,border-color] duration-200 ease-quart',
-          'hover:-translate-y-1 hover:shadow-hover hover:border-border-strong',
+          'bg-surface border-b border-border',
+          'transition-[transform,border-color] duration-300 ease-quart',
+          'hover:-translate-y-1 hover:border-accent',
           'motion-reduce:hover:translate-y-0 motion-reduce:transition-none',
         ].join(' ')}
       >
         {/* Imagen */}
-        <div className="relative aspect-[4/3] bg-surface-2 overflow-hidden">
+        <div className="catalog-card-image relative aspect-[4/3] bg-surface-2 overflow-hidden">
           <img
             src={item.image}
             alt={`${item.title} — ${item.description}`}

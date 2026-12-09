@@ -4,15 +4,15 @@
 
 /**
  * Formatea un precio con la moneda indicada.
- * 480 + EUR -> "480 €"
- * 1450 + EUR -> "1.450 €"
+ * 480 + PEN -> "S/ 480"
+ * 1450 + PEN -> "S/ 1.450"
  *
  * @param {number} amount
- * @param {string} [currency='EUR']
- * @param {string} [locale='es-ES']
+ * @param {string} [currency='PEN']
+ * @param {string} [locale='es-PE']
  * @returns {string}
  */
-export function formatPrice(amount, currency = 'EUR', locale = 'es-ES') {
+export function formatPrice(amount, currency = 'PEN', locale = 'es-PE') {
   if (typeof amount !== 'number' || Number.isNaN(amount)) return ''
   return new Intl.NumberFormat(locale, {
     style: 'currency',

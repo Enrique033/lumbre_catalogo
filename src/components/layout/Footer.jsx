@@ -6,6 +6,8 @@ import { BUSINESS } from '@/data/business.js'
 
 const NAV_LINKS = [
   { href: '#estudio', label: 'Sobre LUMBRE' },
+  { href: '#taller', label: 'Taller' },
+  { href: '#proyectos', label: 'Proyectos' },
   { href: '#contacto', label: 'Contacto' },
 ]
 
